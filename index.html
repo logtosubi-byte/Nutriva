@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>NUTRIVA</title>
+  <meta name="description" content="NUTRIVA: Eat smart. Live better.">
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="NUTRIVA">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <link rel="icon" href="./icon-180.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Icon library -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Z"/><path d="M5 19 14 10"/>
+    </symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m3 11 9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/>
+    </symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 4h13v16H7a2 2 0 0 1-2-2Z"/><path d="M5 18a2 2 0 0 1 2-2h11M9 8h5"/>
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+      <path d="M12 5v14M5 12h14"/>
+    </symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M4 20h16M7 17v-5M12 17V5M17 17V9"/>
+    </symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="m6 6 12 12M18 6 6 18"/>
+    </symbol>
+    <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m15 5-7 7 7 7"/>
+    </symbol>
+    <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m9 5 7 7-7 7"/>
+    </symbol>
+    <symbol id="i-water" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11Z"/>
+    </symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8 10a5 5 0 0 1 8 0M12 11l2-2"/>
+    </symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M4 8h4l2-3h4l2 3h4v11H4Z"/><circle cx="12" cy="13" r="3.500"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <circle cx="11" cy="11" r="6.500"/><path d="m16 16 4 4"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="m12 3 2.700 5.600 6.100.8-4.500 4.300 1.100 6.100L12 16.900l-5.400 2.900 1.100-6.100-4.500-4.300 6.100-.8Z"/>
+    </symbol>
+  </svg>
+
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">
+          <svg class="icon" aria-hidden="true"><use href="#i-leaf"></use></svg>
+        </span>
+        <div>
+          <h1>NUTRIVA</h1>
+          <p>Eat smart. Live better.</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="date-bar" id="date-bar">
+      <button type="button" class="icon-btn" id="prev-day" aria-label="Previous day">
+        <svg class="icon" aria-hidden="true"><use href="#i-left"></use></svg>
+      </button>
+      <label class="date-picker">
+        <span id="date-label">Today</span>
+        <input type="date" id="date-input" aria-label="Choose date">
+      </label>
+      <button type="button" class="icon-btn" id="next-day" aria-label="Next day">
+        <svg class="icon" aria-hidden="true"><use href="#i-right"></use></svg>
+      </button>
+    </div>
+
+    <main id="main">
+      <section class="view active" id="view-home" aria-label="Dashboard">
+        <p class="loading">Setting up NUTRIVA…</p>
+      </section>
+      <section class="view" id="view-diary" aria-label="Food diary"></section>
+      <section class="view" id="view-insights" aria-label="Insights"></section>
+      <section class="view" id="view-settings" aria-label="Settings"></section>
+      <noscript><p class="loading">Please enable JavaScript to use NUTRIVA.</p></noscript>
+    </main>
+  </div>
+
+  <nav class="tabbar" aria-label="Main navigation">
+    <button type="button" class="tab active" data-view="home">
+      <svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg>
+      <span>Home</span>
+    </button>
+    <button type="button" class="tab" data-view="diary">
+      <svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>
+      <span>Diary</span>
+    </button>
+    <button type="button" class="fab" id="add-food" aria-label="Add food">
+      <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+    </button>
+    <button type="button" class="tab" data-view="insights">
+      <svg class="icon" aria-hidden="true"><use href="#i-chart"></use></svg>
+      <span>Insights</span>
+    </button>
+    <button type="button" class="tab" data-view="settings">
+      <svg class="icon" aria-hidden="true"><use href="#i-settings"></use></svg>
+      <span>Settings</span>
+    </button>
+  </nav>
+
+  <!-- Slide-up panel used for adding and editing -->
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet-backdrop" data-close-sheet></div>
+    <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div class="sheet-head">
+        <h2 id="sheet-title">Add food</h2>
+        <button type="button" class="icon-btn" data-close-sheet aria-label="Close">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+      <div class="sheet-body" id="sheet-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./db.js" defer></script>
+  <script src="./foods.js" defer></script>
+  <script src="./app.js" defer></script>
+  <script src="./extras.js" defer></script>
+</body>
+</html>
